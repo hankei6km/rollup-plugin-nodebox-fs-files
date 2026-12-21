@@ -42,6 +42,6 @@
   },
   "dependencies": {
     "@rollup/pluginutils": "^5.0.2",
-    "rollup": "^4.5.0"
+    "rollup": "^5.0.2"
   }
 }
